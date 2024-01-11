@@ -2,7 +2,7 @@
  
 In deze wiki laat ik mijn werkwijze zien en het werkproces. Klik hieronder op de links om de verschillende werkprocessen te zien. 
 
-[1. Analyseren 🕵🏻](https://github.com/Patrickkhr/fix-the-flow-wireflow-interactive/wiki/1.-Analyseren-%F0%9F%95%B5%F0%9F%8F%BB)
+[1. Analyseren 🕵🏻](https://github.com/Patrickkhr/opdracht-component-detail-pagina/wiki/1.-Analyseren-%F0%9F%95%B5%F0%9F%8F%BB)
 
 [2. Ontwerpen 🎨](https://github.com/Patrickkhr/fix-the-flow-wireflow-interactive/wiki/2.-Ontwerpen-%F0%9F%8E%A8)
 
